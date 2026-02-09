@@ -1,0 +1,3 @@
+com/saas/common/exception/TenantNotFoundException.class
+com/saas/common/exception/GlobalExceptionHandler.class
+com/saas/common/exception/GlobalExceptionHandler$ErrorResponse.class

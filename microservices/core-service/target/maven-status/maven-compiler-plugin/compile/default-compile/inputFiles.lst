@@ -1,0 +1,14 @@
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/service/ProductService.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/CoreApplication.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/config/TenantFlywayConfig.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/repository/ProductRepository.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/service/TenantOnboardingService.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/config/RedisConfig.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/domain/Tenant.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/domain/Product.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/repository/TenantRepository.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/config/OpenApiConfig.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/config/MetricsConfig.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/config/MultiTenantJpaConfig.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/web/ProductController.java
+/home/abel/Desktop/PROJECTS/multi-tenent/microservices/core-service/src/main/java/com/saas/core/web/TenantOnboardingController.java

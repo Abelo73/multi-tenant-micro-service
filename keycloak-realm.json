@@ -1,0 +1,44 @@
+{
+    "id": "saas-realm",
+    "realm": "saas-realm",
+    "enabled": true,
+    "roles": {
+        "realm": [
+            {
+                "name": "admin",
+                "description": "System Admin"
+            },
+            {
+                "name": "tenant_admin",
+                "description": "Tenant Admin"
+            }
+        ]
+    },
+    "clients": [
+        {
+            "clientId": "saas-client",
+            "enabled": true,
+            "publicClient": true,
+            "directAccessGrantsEnabled": true,
+            "webOrigins": [
+                "*"
+            ]
+        }
+    ],
+    "users": [
+        {
+            "username": "admin",
+            "enabled": true,
+            "credentials": [
+                {
+                    "type": "password",
+                    "value": "password",
+                    "temporary": false
+                }
+            ],
+            "realmRoles": [
+                "admin"
+            ]
+        }
+    ]
+}

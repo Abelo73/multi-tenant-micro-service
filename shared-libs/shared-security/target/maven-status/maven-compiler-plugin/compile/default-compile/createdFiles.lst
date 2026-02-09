@@ -1,0 +1,2 @@
+com/saas/security/config/SecurityConfig.class
+com/saas/security/utils/JwtAuthorityConverter.class

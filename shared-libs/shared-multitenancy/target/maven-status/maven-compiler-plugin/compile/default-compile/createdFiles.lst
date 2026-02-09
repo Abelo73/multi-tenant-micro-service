@@ -1,0 +1,4 @@
+com/saas/multitenancy/hibernate/MultiTenantConnectionProviderImpl.class
+com/saas/multitenancy/context/TenantContextFilter.class
+com/saas/multitenancy/context/TenantContext.class
+com/saas/multitenancy/resolver/TenantIdentifierResolver.class

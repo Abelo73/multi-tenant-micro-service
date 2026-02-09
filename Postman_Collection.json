@@ -1,0 +1,69 @@
+{
+	"info": {
+		"_postman_id": "c6a2b1b3-6e3e-4b2e-9d2e-6e3e4b2e9d2e",
+		"name": "Multi-Tenant SaaS API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Get Token",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{ "key": "client_id", "value": "saas-client", "type": "text" },
+								{ "key": "grant_type", "value": "password", "type": "text" },
+								{ "key": "username", "value": "admin", "type": "text" },
+								{ "key": "password", "value": "password", "type": "text" }
+							]
+						},
+						"url": {
+							"raw": "http://localhost:8080/realms/saas-realm/protocol/openid-connect/token"
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Core Service",
+			"item": [
+				{
+					"name": "List Products (Tenant A)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{ "key": "X-Tenant-ID", "value": "tenant_a", "type": "text" },
+							{ "key": "Authorization", "value": "Bearer {{token}}", "type": "text" }
+						],
+						"url": {
+							"raw": "http://localhost:8081/api/v1/core/products"
+						}
+					}
+				},
+				{
+					"name": "Create Product (Tenant B)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "X-Tenant-ID", "value": "tenant_b", "type": "text" },
+							{ "key": "Authorization", "value": "Bearer {{token}}", "type": "text" },
+							{ "key": "Content-Type", "value": "application/json", "type": "text" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Tenant B Product\",\n    \"price\": 199.99\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8081/api/v1/core/products"
+						}
+					}
+				}
+			]
+		}
+	]
+}
